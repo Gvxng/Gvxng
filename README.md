@@ -4,7 +4,6 @@
 
 I'm a third-year Computer Science Technology student at Champlain College Saint-Lambert, interested in backend development and applied AI.
 
-**Seeking a Winter 2027 internship** in Greater Montréal.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/yanis-achamou-a0a75b30b/)
 
