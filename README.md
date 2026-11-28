@@ -2,9 +2,9 @@
 
 ## About me
 
-I'm Yanis, a third-year Computer Science Technology student at Champlain College Saint-Lambert. I enjoy building backend services, tracing bugs through a system, and writing tests that show why a fix works. I'm interested in how AI can help solve practical problems in software.
+I'm a third-year Computer Science Technology student at Champlain College Saint-Lambert, interested in backend development and applied AI.
 
-I'm looking for a **Winter 2027 internship** in software development or applied AI in the Greater Montréal area.
+**Seeking a Winter 2027 internship** in Greater Montréal.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/yanis-achamou-a0a75b30b/)
 
