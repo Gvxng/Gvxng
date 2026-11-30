@@ -44,24 +44,27 @@ I'm a third-year Computer Science Technology student at Champlain College Saint-
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="20%" valign="top">
+      <h3>Mathenuphar</h3>
+      <p>I co-built a learning game where a frog jumps across lily pads when players answer correctly. I worked on the gameplay UI and animations.</p>
+      <p><code>Unity</code> <code>C#</code></p>
+    </td>
+    <td width="20%" valign="top">
       <h3><a href="https://github.com/cgerard321/champlain_petclinic">Champlain PetClinic</a></h3>
       <p>I worked on the Cart Service, tracing bugs, writing tests, and incorporating code review feedback.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>JUnit 5</code></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="20%" valign="top">
       <h3>ReflectoFlow</h3>
       <p>Team capstone for managing quotes, site visits, and installations. I helped define requirements, map workflows, and build Figma prototypes.</p>
       <p><code>Vue</code> <code>Spring Boot</code> <code>PostgreSQL</code></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="20%" valign="top">
       <h3><a href="https://github.com/Gvxng/restaurant-reservation">Restaurant Reservation</a></h3>
       <p>A teammate and I built Spring Boot services for bookings, menus, and loyalty, with an API gateway and a reservation aggregator.</p>
       <p><code>Spring Boot</code> <code>Docker</code> <code>Microservices</code></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="20%" valign="top">
       <h3><a href="https://github.com/Gvxng/StepStyle">StepStyle</a></h3>
       <p>Android app for browsing shoes, managing a shopping cart, and tracking inventory.</p>
       <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Room</code></p>
