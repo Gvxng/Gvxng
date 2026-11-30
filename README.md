@@ -45,7 +45,7 @@ I'm a third-year Computer Science Technology student at Champlain College Saint-
 <table width="100%">
   <tr>
     <td width="20%" valign="top">
-      <h3>Mathenuphar</h3>
+      <p><strong>Mathenuphar</strong></p>
       <p>I co-built a learning game where a frog jumps across lily pads when players answer correctly. I worked on the gameplay UI and animations.</p>
       <p><code>Unity</code> <code>C#</code></p>
     </td>
