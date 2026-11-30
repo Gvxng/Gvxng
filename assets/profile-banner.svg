@@ -1,53 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280">
   <title>Yanis Achamou</title>
   <desc>Software development and applied AI</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="880" y2="230" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#101720"/>
-      <stop offset="1" stop-color="#142e39"/>
+    <clipPath id="frame"><rect width="960" height="280" rx="22"/></clipPath>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101116"/>
+      <stop offset="1" stop-color="#181630"/>
     </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0v24" fill="none" stroke="#4d6e79" stroke-opacity=".29"/>
+    <radialGradient id="glow" cx=".76" cy=".42" r=".55">
+      <stop stop-color="#554294" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#25203d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#c0b0ff" opacity=".18"/>
     </pattern>
-    <clipPath id="card">
-      <rect width="880" height="230" rx="18"/>
-    </clipPath>
+    <linearGradient id="orbit" x2="1" y2="1">
+      <stop stop-color="#ae97ff"/>
+      <stop offset=".55" stop-color="#7461bb"/>
+      <stop offset="1" stop-color="#8ef1ce"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#b7a2ff"/>
+      <stop offset="1" stop-color="#8ef1ce"/>
+    </linearGradient>
   </defs>
 
-  <g clip-path="url(#card)">
-    <rect width="880" height="230" fill="url(#background)"/>
-    <rect x="552" width="328" height="230" fill="url(#grid)"/>
-    <path d="M552 0v230" fill="none" stroke="#375460"/>
-    <path d="M40 192h472" fill="none" stroke="#34505b"/>
-    <path d="M40 192h80" fill="none" stroke="#67e8d4" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="280" fill="url(#background)"/>
+    <rect x="320" width="640" height="280" fill="url(#glow)"/>
+    <rect x="576" width="384" height="280" fill="url(#dots)"/>
 
-    <g font-family="Consolas, Menlo, monospace" fill="#67e8d4">
-      <text x="40" y="57" font-size="19">@Gvxng</text>
-    </g>
-    <g font-family="Segoe UI, Arial, sans-serif">
-      <text x="37" y="119" fill="#f4f9fc" font-size="53" font-weight="700">Yanis Achamou</text>
-      <text x="40" y="160" fill="#c5dce4" font-size="24">Software development &amp; applied AI</text>
+    <g transform="translate(752 140)" fill="none">
+      <circle r="101" stroke="#a994f1" stroke-opacity=".16"/>
+      <circle r="74" stroke="#a994f1" stroke-opacity=".25" stroke-dasharray="2 7"/>
+      <path d="M0-115V115M-126 0H126" stroke="#a994f1" stroke-opacity=".16"/>
+      <ellipse rx="154" ry="53" transform="rotate(-28)" stroke="url(#orbit)" stroke-width="1.5"/>
+      <ellipse rx="139" ry="53" transform="rotate(31)" stroke="#b9a6ff" stroke-opacity=".42"/>
+      <ellipse rx="110" ry="44" transform="rotate(-64)" stroke="#b9a6ff" stroke-opacity=".29"/>
+      <circle cx="-102" cy="75" r="5" fill="#9bf5d5"/>
+      <circle cx="103" cy="-74" r="6" fill="#c4b2ff"/>
+      <circle cx="117" cy="65" r="3" fill="#a78bfa"/>
+      <circle cx="-28" cy="-91" r="3" fill="#9bf5d5"/>
+      <rect x="-37" y="-37" width="74" height="74" rx="22" fill="#1d1a35" stroke="#b9a6ff" stroke-width="1.5"/>
+      <path d="m-12-9-9 9 9 9m24-18 9 9-9 9m-9-23-6 28" stroke="#f3efff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <g fill="none" stroke="#548592" stroke-width="2">
-      <path d="M604 115h56m64 0h52M724 101h24V58h46m-70 71h24v43h46"/>
-      <path d="M620 115v43h40m-40-43V72h40" stroke-dasharray="3 5"/>
-    </g>
-    <g fill="#142c36" stroke="#67e8d4" stroke-width="2">
-      <rect x="660" y="83" width="64" height="64" rx="14"/>
-      <rect x="794" y="44" width="28" height="28" rx="6"/>
-      <rect x="776" y="101" width="28" height="28" rx="6"/>
-      <rect x="794" y="158" width="28" height="28" rx="6"/>
-      <circle cx="604" cy="115" r="4"/>
-    </g>
-    <g fill="#67e8d4">
-      <circle cx="660" cy="72" r="3"/>
-      <circle cx="660" cy="158" r="3"/>
-      <circle cx="808" cy="58" r="3"/>
-      <circle cx="790" cy="115" r="3"/>
-      <circle cx="808" cy="172" r="3"/>
-    </g>
-    <path d="m682 108-7 7 7 7m20-14 7 7-7 7m-7-19-6 24" fill="none" stroke="#e8fbf9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="54" y="53" width="48" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="54" y="93" fill="#c9baff" font-family="Consolas, Menlo, monospace" font-size="20">@Gvxng</text>
+    <text x="50" y="165" fill="#faf8ff" font-family="Segoe UI, Arial, sans-serif" font-size="67" font-weight="700" letter-spacing="-1">Yanis Achamou</text>
+    <text x="54" y="210" fill="#d1cde4" font-family="Segoe UI, Arial, sans-serif" font-size="26">Software development · Applied AI</text>
   </g>
-  <rect x=".5" y=".5" width="879" height="229" rx="17.5" fill="none" stroke="#375460"/>
+  <rect x=".5" y=".5" width="959" height="279" rx="21.5" fill="none" stroke="#4b4069"/>
 </svg>
